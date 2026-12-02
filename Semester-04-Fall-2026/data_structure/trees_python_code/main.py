@@ -1,7 +1,7 @@
 """Data Structures Final Group Project: Trees and Traversals.
 
 Group members:
-    Yang Gurung       20253698
+    Yang Gurung       20253698 
     Shova Bohara      20244155
     Aayusha Bardewa   20253665
     Looniva Manandhar 20253724
