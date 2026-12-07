@@ -20,6 +20,7 @@ public:
 
 
 int main() {
+    // the object chooses the type in <>
     Book<int> b1(5);
     Book<string> b2("BookName");
 
