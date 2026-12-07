@@ -23,6 +23,10 @@ int main()
     string s;
     fin >> s;
     cout << "Result from a file: " << s << endl;
+
+    // reading with getline()
+    getline(fin, s);
+    cout << "Resule from a file(getline): " << s << endl;
     fin.close();
 
     return 0;
