@@ -26,5 +26,19 @@ int main()
         cout << msg << endl;
     }
 
+    // catch all
+    try
+    {
+        throw 2.5;
+    }
+    catch (int num)
+    {
+        cout << num << endl;
+    }
+    catch (...)
+    {
+        cout << "Unknown error caught." << endl;
+    }
+
     return 0;
 }
