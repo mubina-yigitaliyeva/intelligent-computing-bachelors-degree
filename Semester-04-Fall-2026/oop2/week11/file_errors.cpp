@@ -6,6 +6,7 @@ using namespace std;
 
 int main()
 {
+    // file openning error
     ifstream fin("data.txt");
 
     if (!fin.is_open())
@@ -14,9 +15,18 @@ int main()
         return 0;
     }
 
+    // reaching the end of the file
+
     string line;
-    getline(fin, line);
-    cout << line << endl;
+    while (getline(fin, line))
+    {
+        cout << line << endl;
+    }
+
+    if (fin.eof())
+    {
+        cout << "Reached the end of file" << endl;
+    }
 
     fin.close();
 
