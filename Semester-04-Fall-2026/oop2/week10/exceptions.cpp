@@ -1,4 +1,5 @@
 #include <iostream>
+#include <exception>
 
 using namespace std;
 
@@ -6,24 +7,20 @@ int main()
 {
 
     int numbers[5] = {10, 20, 30, 40, 50};
-
     int index;
-
     cout << "Enter index: ";
     cin >> index;
-
     try
     {
         if (index < 0 || index > 4)
         {
-            throw "Index is out of range";
+            throw out_of_range("Index is out of range");
         }
-
         cout << numbers[index] << endl;
     }
-    catch (const char *msg)
+    catch (const out_of_range &e)
     {
-        cout << msg << endl;
+        cout << "Error: " << e.what() << endl;
     }
 
     // catch all
