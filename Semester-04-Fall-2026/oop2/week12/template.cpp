@@ -3,6 +3,7 @@
 using namespace std;
 
 template <typename T>
+// template <class A> same as the first one
 T sum(T a, T b)
 {
     return a + b;
