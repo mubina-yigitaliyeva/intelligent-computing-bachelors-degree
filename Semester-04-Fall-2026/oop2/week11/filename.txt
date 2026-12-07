@@ -1,2 +1,0 @@
-Writing to a file
-Appending to a file

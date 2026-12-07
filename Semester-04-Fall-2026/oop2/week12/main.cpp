@@ -18,6 +18,7 @@ public:
     }
 };
 
+
 int main() {
     Book<int> b1(5);
     Book<string> b2("BookName");
